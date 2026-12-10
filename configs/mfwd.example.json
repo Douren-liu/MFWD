@@ -1,0 +1,5 @@
+{
+  "dataset": "MFWD",
+  "root": "../data/MFWD",
+  "species": ["ARTVU", "POROL", "PULDY", "SOLNI", "VIOAR"]
+}

@@ -1,0 +1,8 @@
+# Direct dependency versions tested on Python 3.13.5, Windows x64.
+# Install the torch/torchvision CPU or CUDA build first; this file does not
+# lock transitive dependencies, OS libraries or the GPU driver.
+numpy==2.4.4
+Pillow==12.2.0
+torch==2.7.1
+torchvision==0.22.1
+matplotlib==3.10.9
